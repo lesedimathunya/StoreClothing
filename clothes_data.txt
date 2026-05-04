@@ -1,0 +1,5 @@
+T-Shirt | Casual | M | 199.99 | 50
+Jeans | Denim | 32 | 499.99 | 30
+Jacket | Winter | L | 899.99 | 20
+Dress | Formal | S | 699.99 | 25
+Shorts | Summer | M | 299.99 | 40

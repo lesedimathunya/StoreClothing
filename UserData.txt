@@ -1,0 +1,5 @@
+johndoe | johndoe@email.com | 5f4dcc3b5aa765d61d8327deb882cf99 | John Doe | pending | customer
+janesmith | janesmith@email.com | 5f4dcc3b5aa765d61d8327deb882cf99 | Jane Smith | verified | customer
+mikej| mikej@email.com | 5f4dcc3b5aa765d61d8327deb882cf99 | Mike Johnson | verified | customer
+sarahw | sarahw@email.com | 5f4dcc3b5aa765d61d8327deb882cf99 | Sarah Wilson | pending | customer
+davidb | davidb@email.com | 5f4dcc3b5aa765d61d8327deb882cf99 | David Brown | verified | customer
